@@ -1,27 +1,27 @@
-# Written by update-formula.sh from E8 0.5.23's release; edit the
+# Written by update-formula.sh from E8 0.5.24's release; edit the
 # script, not this file.
 class E8 < Formula
   desc "Editor that works the way Emacs works, extended in TypeScript"
   homepage "https://github.com/e8-editor/e8"
-  version "0.5.23"
+  version "0.5.24"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/e8-editor/e8/releases/download/v0.5.23/e8-0.5.23-aarch64-apple-darwin.tar.gz"
-      sha256 "eda9425a809835cb4bfc482df295670e1d82a4d03180de93b14b1fa0ccc98633"
+      url "https://github.com/e8-editor/e8/releases/download/v0.5.24/e8-0.5.24-aarch64-apple-darwin.tar.gz"
+      sha256 "bbe23eff07de461a47ac9d55359fed8d9336f9193eaab0dcb121795d8321e1e2"
 
       resource "app" do
-        url "https://github.com/e8-editor/e8/releases/download/v0.5.23/E8-0.5.23-aarch64-apple-darwin.app.tar.gz"
-        sha256 "4a6cda10848398e8346cd79e5d70d7cc96bdd4cd1e93db0b9929ce3e3a5cf75b"
+        url "https://github.com/e8-editor/e8/releases/download/v0.5.24/E8-0.5.24-aarch64-apple-darwin.app.tar.gz"
+        sha256 "4e8090373edf9e49869d9727627491a9bc8f20462129a83e6e5a6328423d4c63"
       end
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/e8-editor/e8/releases/download/v0.5.23/e8-0.5.23-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e5c72bc2832c1e30da89588357a5cd60db361e8f69813c9a25a449cc4d5d2e4a"
+      url "https://github.com/e8-editor/e8/releases/download/v0.5.24/e8-0.5.24-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4ddd0d26834e849e4bcd63b0f40bd77af076c4beb9f4dcad27eb8c6feac28a26"
     end
   end
 
